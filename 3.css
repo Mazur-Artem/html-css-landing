@@ -1,0 +1,206 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  color: #000000;
+  background: linear-gradient(
+    to right,
+    #FF647F 0%,
+    #FF647F 43.8%,
+    #FFFFFF 43.8%,
+    #FFFFFF 100%
+  );
+  min-height: 100vh;
+}
+
+.page-wrapper {
+  max-width: 1280px;
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 36px 80px 48px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* --- HEADER --- */
+.header {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 700;
+  color: #000000;
+  text-decoration: none;
+  letter-spacing: -0.5px;
+}
+
+.header-actions {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 36px;
+}
+
+.nav {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 32px;
+}
+
+.nav-link {
+  font-size: 14px;
+  font-weight: 500;
+  color: #000000;
+  text-decoration: none;
+  letter-spacing: 0.8px;
+}
+
+.nav-link.active {
+  font-weight: 800;
+}
+
+.auth-buttons {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 20px;
+}
+
+/* --- BUTTONS --- */
+.btn {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.8px;
+  padding: 12px 24px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+.btn-primary {
+  background-color: #2B85FF;
+  color: #FFFFFF;
+  border: 1px solid #2B85FF;
+}
+
+.btn-outline {
+  background-color: #FFFFFF;
+  color: #2B85FF;
+  border: 1px solid #2B85FF;
+}
+
+.btn-large {
+  padding: 16px 32px;
+  font-size: 14px;
+}
+
+/* --- MAIN --- */
+.main {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  gap: 48px;
+  margin: 40px 0;
+}
+
+.hero-content {
+  max-width: 540px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 28px;
+}
+
+.hero-title {
+  font-size: 46px;
+  font-weight: 800;
+  line-height: 1.15;
+  color: #000000;
+  white-space: nowrap;
+}
+
+.hero-text {
+  font-family: 'Space Mono', monospace;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.75;
+  color: #111111;
+}
+
+.hero-buttons {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 22px;
+  margin-top: 8px;
+}
+
+.hero-image {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.hero-image img {
+  max-width: 470px;
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* --- FOOTER / PARTNERS --- */
+.partners {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 26px;
+  padding-top: 16px;
+}
+
+.partner-circle {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background-color: #DCDCDC;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.partner-wordmark {
+  font-weight: 800;
+  color: #000000;
+  letter-spacing: -0.5px;
+}
+
+.partner-wordmark.fiverr {
+  font-size: 22px;
+  margin-left: 6px;
+}
+
+.partner-wordmark.netflix {
+  font-size: 20px;
+  letter-spacing: 0.5px;
+}
